@@ -1,0 +1,58 @@
+solid ascii
+ facet normal -0.721995 -0.618853 -0.309426
+  outer loop
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0425 29.2536 32.9158
+  endloop
+ endfacet
+ facet normal 0.494666 -0.777332 -0.388666
+  outer loop
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0426 29.2536 32.9158
+  endloop
+ endfacet
+ facet normal -0.783713 0.522475 -0.335877
+  outer loop
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0425 29.2536 32.9158
+   vertex 17.0426 29.2536 32.9158
+  endloop
+ endfacet
+ facet normal 0.566941 0.692928 -0.445454
+  outer loop
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0426 29.2536 32.9158
+  endloop
+ endfacet
+ facet normal -0.604708 -0.518321 0.604708
+  outer loop
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0425 29.2536 32.9158
+  endloop
+ endfacet
+ facet normal 0.382625 -0.601268 0.70148
+  outer loop
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0426 29.2536 32.9158
+  endloop
+ endfacet
+ facet normal -0.639602 0.426401 0.639602
+  outer loop
+   vertex 17.0425 29.2536 32.9158
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0426 29.2536 32.9158
+  endloop
+ endfacet
+ facet normal 0.413275 0.505114 0.75767
+  outer loop
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0426 29.2536 32.9158
+   vertex 17.0426 29.2536 32.9158
+  endloop
+ endfacet
+endsolid
